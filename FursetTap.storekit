@@ -1,0 +1,51 @@
+{
+  "identifier" : "FursetTap-Local-Products",
+  "nonRenewingSubscriptions" : [
+  ],
+  "products" : [
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "100000001",
+      "localizations" : [
+        {
+          "description" : "Seven-day sponsored placement test product.",
+          "displayName" : "Sponsored spot — 7 days",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "az.fursettap.sponsor.week",
+      "referenceName" : "Sponsored spot 7 days (local test)",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "5.99",
+      "familyShareable" : false,
+      "internalID" : "100000002",
+      "localizations" : [
+        {
+          "description" : "Thirty-day sponsored placement test product.",
+          "displayName" : "Sponsored spot — 30 days",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "az.fursettap.sponsor.month",
+      "referenceName" : "Sponsored spot 30 days (local test)",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0",
+    "_developerTeamID" : "6MTWJS68NR",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
