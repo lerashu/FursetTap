@@ -37,6 +37,6 @@ Reviews, ratings, and outdated-offer reports are currently stored on the device 
 
 Offer suggestions and paid sponsor applications currently open the system share sheet; submissions are not automatically delivered to the app owner. Before launch, configure real StoreKit products and prices in App Store Connect, validate purchases on a backend, and connect an intake destination for submissions. The included StoreKit configuration is only for Xcode testing.
 
-## Privacy and repository access
+## License and security
 
-This project is intended to be distributed as a **private GitHub repository**. No open-source license is included; all rights are reserved by the project owner. A private repository restricts access to explicitly authorized GitHub accounts, but does not prevent an authorized collaborator from copying files. Avoid adding signing credentials, API secrets, personal data, or provisioning profiles to Git history.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details. The repository is public, so its source can be viewed and reused under the terms of that license. Never commit signing credentials, API secrets, personal data, or provisioning profiles.
